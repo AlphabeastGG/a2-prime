@@ -30,4 +30,4 @@ A2 PRIME reads the network packets the game receives (Npcap) and looks at the sc
 craft screen is open; it never writes to the game, its memory or its files and sends nothing to the game.
 Your data stays on your PC in `%APPDATA%\A2 PRIME\`.
 
-Questions and bugs: [Discord](https://discord.gg/xt2ymkRMrv). Not affiliated with NCSOFT.
+Questions and bugs: [Discord](https://discord.gg/p72R7Gr9RW). Not affiliated with NCSOFT.
