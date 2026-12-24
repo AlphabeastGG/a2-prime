@@ -22,7 +22,7 @@ The DPS meter, Combat Logs and everything read from the game need [Npcap](https:
 - **Alerts** before field bosses and events, Hidden Cube alerts
 - **DPS meter** on boss fights: party damage, boss HP and time to kill
 - **Combat Logs**: per-skill damage, crits, front / back / side hits, PvP deaths and kills, fight compare
-- **Black Market** badges, **Skill Tracker** (cooldowns worked out for you), a **Daily / Weekly** checklist the game fills in
+- **Black Market** badges, a **Daily / Weekly** checklist the game fills in
 - **Themes**: Asmodian, Elyos or Neutral; **Streaming** (OBS / Streamlabs browser source)
 - **Placement**: drag and resize every overlay; overlays let clicks through while you play (hold Alt to click them)
 
